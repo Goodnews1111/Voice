@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Voice Button</title>
+        <meta chartset="UTF-8">
+        <meta name="viewport" content="width-content-width, initial-scale=1.0">
+    </head>
+    <style>
+        * {
+            padding:0;
+            margin:0;
+        }
+        body {
+            overflow: hidden;
+            background-color: #1a0231;
+        }
+        .container {
+            width:180px;
+            height: 180px;
+            background-color: rgb(35, 4, 69);
+            position: absolute;
+            top:50%;
+            z-index: -1;
+            left:50%;
+            transform: translate(-50%,-50%);
+            border-radius: 50%;
+        }
+        .div1 img {
+            width: 50px;
+            height: 50px;
+            position: absolute;
+            top:50%;
+            z-index: 2;
+            left:50%;
+            transform: translate(-50%,-50%);
+            border-radius: 50%;
+        }
+        .div2 {
+            width: 50px;
+            height: 50px;
+            position: absolute;
+            top:50%;
+            z-index: 2;
+            left:50%;
+            transform: translate(-50%,-50%);
+            border-radius: 50%;
+            border: 1px solid transparent;
+            background-color: rgb(92, 16, 163);
+            animation: animate1 0.8s linear infinite alternate;
+        }
+        @keyframes animate1 {
+            from{
+                padding: 30px;
+            }
+            to {
+                padding: 40px;
+            }
+        }
+        .shadow {
+            width:180px;
+            height: 180px;
+            position: absolute;
+            top:50%;
+            z-index: -1;
+            left:50%;
+            transform: translate(-50%,-50%);
+            border-radius: 50%;
+            box-shadow: 5px -3px 30px 6px #823ca6, 5px 5px 20px 6px #aab3d2,
+            -6px -7px 5px 6px #5acee3, 3px 5px 9px 5px #1b7d8f,5px 5px 10px 5px
+            #f30bf5;
+            animation: animate2 1.5s linear infinite;
+            transform-origin: center;
+
+        }
+        @keyframes animate2 {
+           from {
+            transform:translate( -50%, -50%) rotate(0deg);
+        }
+        to {
+            transform: translate( -50%, -50%) rotate(360deg);
+        }
+        }
+
+
+    </style>
+    <body>
+        <div class="shadow"></div>
+                <div class="container"></div>
+                <div class="div2">
+                   <div class="div1"> <img src="google-voice-search-icon-20.jpg" alt="Voice icon"></div>
+                </div>
+    </body>
+    </html>
